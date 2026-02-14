@@ -1,8 +1,14 @@
 # WAPP Ticket Analyzer
 
-AWS Well-Architected Framework ticket analysis system using Strands Agents and Bedrock AgentCore.
+⚠️ This project is a vibe-coded Proof of Concept (PoC) done within an hour during a Well-Architected Partner Day event in Munich in Feb 2026 ⚠️
+
+⭐ If this repo gets at least 15 stars, I'll work on making it production-ready ⭐
 
 ## Overview
+
+AWS Well-Architected Framework ticket analysis system using
+[Strands Agents](https://strandsagents.com/latest/) and
+[Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/).
 
 This proof-of-concept demonstrates an AI-powered architecture analysis system that:
 
